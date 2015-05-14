@@ -1,4 +1,4 @@
-## xAODcollector
+### xAODcollector
 xAODcollector consists of two flume instances. The first flume instance collects information sent by each ATLAS analysis job, stores it in HDFS, log files and sends to flume instance at CERN, where it stores it in HDFS and indexes it in ElasticSearch.
 
 The flume instance at University of Chicago source listens for JSON messages on port hadoop-dev.mwt2.org:18090.
