@@ -1,5 +1,3 @@
-# Welcome to the xAODmonitor wiki!
-
 ## xAODcollector
 xAODcollector consists of two flume instances. The first flume instance collects information sent by each ATLAS analysis job, stores it in HDFS, log files and sends to flume instance at CERN, where it stores it in HDFS and indexes it in ElasticSearch.
 
